@@ -1,0 +1,9 @@
+/* App.css - Minimal overrides; most styling uses Bootstrap + index.css */
+
+/* Remove default Vite styles */
+#root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
